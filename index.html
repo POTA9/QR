@@ -1315,6 +1315,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (targetCard && targetCard !== dragState.draggedCard) {
       targetCard.classList.add('drag-over');
       dragState.dragOverIndex = parseInt(targetCard.dataset.index, 10);
+    } else {
+      dragState.dragOverIndex = -1;
     }
   }
 
